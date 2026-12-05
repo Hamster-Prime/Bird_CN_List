@@ -6,33 +6,33 @@
 
 ## 📊 最新统计信息
 
-**最后更新时间:** 2026-12-05 06:56:26
+**最后更新时间:** 2026-12-06 06:32:41
 
 ### 📈 总体统计
-- **总CIDR记录数:** 13972
+- **总CIDR记录数:** 13982
 - **成功更新文件数:** 16 / 16
 
 ### 📁 文件列表及CIDR数量
 
 | 文件名 | 运营商 | CIDR 数量 |
 |---------|---------|-----------|
-| Anycast.conf          | Anycast                   | 4519      |
-| Anycast_IPv6.conf     | Anycast IPv6              | 1873      |
+| Anycast.conf          | Anycast                   | 4557      |
+| Anycast_IPv6.conf     | Anycast IPv6              | 1870      |
 | CN_BTN.conf           | 中国广电              | 24        |
 | CN_BTN_IPv6.conf      | 中国广电 IPv6         | 19        |
 | CN_CERNET.conf        | 中国教育网           | 88        |
-| CN_CERNET_IPv6.conf   | 中国教育网 IPv6      | 88        |
-| CN_CM.conf            | 中国移动              | 325       |
+| CN_CERNET_IPv6.conf   | 中国教育网 IPv6      | 85        |
+| CN_CM.conf            | 中国移动              | 319       |
 | CN_CM_IPv6.conf       | 中国移动 IPv6         | 68        |
-| CN_CT.conf            | 中国电信              | 1790      |
+| CN_CT.conf            | 中国电信              | 1791      |
 | CN_CT_IPv6.conf       | 中国电信 IPv6         | 159       |
 | CN_CU.conf            | 中国联通              | 1324      |
 | CN_CU_IPv6.conf       | 中国联通 IPv6         | 618       |
 | CN_GWBN.conf          | 电信通/长城宽带/鹏博士 | 69        |
 | CN_GWBN_IPv6.conf     | 电信通/长城宽带/鹏博士 IPv6 | 1         |
-| CN_Other.conf         | 中国其他ISP           | 2105      |
-| CN_Other_IPv6.conf    | 中国其他ISP IPv6      | 902       |
+| CN_Other.conf         | 中国其他ISP           | 2085      |
+| CN_Other_IPv6.conf    | 中国其他ISP IPv6      | 905       |
 
 ---
 
-*此信息由 GitHub Actions 自动更新于 2026-12-05 06:56:26*
+*此信息由 GitHub Actions 自动更新于 2026-12-06 06:32:41*

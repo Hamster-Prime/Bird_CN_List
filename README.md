@@ -6,18 +6,18 @@
 
 ## 📊 最新统计信息
 
-**最后更新时间:** 2026-12-11 15:52:59
+**最后更新时间:** 2026-12-12 15:58:00
 
 ### 📈 总体统计
-- **总CIDR记录数:** 14336
+- **总CIDR记录数:** 14378
 - **成功更新文件数:** 16 / 16
 
 ### 📁 文件列表及CIDR数量
 
 | 文件名 | 运营商 | CIDR 数量 |
 |---------|---------|-----------|
-| Anycast.conf          | Anycast                   | 4548      |
-| Anycast_IPv6.conf     | Anycast IPv6              | 1849      |
+| Anycast.conf          | Anycast                   | 4562      |
+| Anycast_IPv6.conf     | Anycast IPv6              | 1877      |
 | CN_BTN.conf           | 中国广电              | 24        |
 | CN_BTN_IPv6.conf      | 中国广电 IPv6         | 19        |
 | CN_CERNET.conf        | 中国教育网           | 88        |
@@ -35,4 +35,4 @@
 
 ---
 
-*此信息由 GitHub Actions 自动更新于 2026-12-11 15:52:59*
+*此信息由 GitHub Actions 自动更新于 2026-12-12 15:58:00*
